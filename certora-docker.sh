@@ -1,0 +1,1 @@
+docker run --rm -it -e CERTORAKEY -v $(pwd):/work certora-docker
